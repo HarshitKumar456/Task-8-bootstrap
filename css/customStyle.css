@@ -1,0 +1,40 @@
+.icon {
+  font-size: 20px;
+  margin: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.icon:hover {
+  background-color: blue;
+  color: white;
+}
+.body-color{
+    background-color: #e6f2ff;
+}
+.box {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box-clr{
+    background-color: #ffdab3;
+}
+.box-2{
+    background-color: #e6ccff;
+}
+.box-3{
+    background-color: #cceeff;
+}
+.box-4{
+    background-color: #ffcccc;
+}
+.box-5{
+    background-color: #ccffdd;
+}
+.box-6{
+    background-color: #b3ecff;
+}
